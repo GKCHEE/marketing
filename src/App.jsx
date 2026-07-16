@@ -115,7 +115,7 @@ export default function App() {
                 allowFullScreen
               ></iframe>
             </div>
-            <p className="text-center text-sm font-bold text-slate-500 mt-4 uppercase tracking-widest">Watch the AutoCAD Demo Series Here</p>
+            <p className="text-center text-sm font-bold text-slate-500 mt-4 uppercase tracking-widest">Watch the Revit Demo Series Here</p>
           </div>
 
           {/* Video 2 */}
@@ -131,7 +131,7 @@ export default function App() {
                 allowFullScreen
               ></iframe>
             </div>
-            <p className="text-center text-sm font-bold text-slate-500 mt-4 uppercase tracking-widest">Watch the Revit Demo Series Here</p>
+            <p className="text-center text-sm font-bold text-slate-500 mt-4 uppercase tracking-widest">Watch the AutoCAD Demo Series Here</p>
           </div>
         </section>
 
